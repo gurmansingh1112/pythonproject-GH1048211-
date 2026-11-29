@@ -1,81 +1,81 @@
-product_id,product_type,product_category,product_detail
-42,Brewed herbal tea,Tea,Lemon Grass Rg
-59,Hot chocolate,Drinking Chocolate,Dark chocolate Lg
-61,Hot chocolate,Drinking Chocolate,Sustainably Grown Organic Lg
-33,Gourmet brewed coffee,Coffee,Ethiopia Lg
-56,Brewed Chai tea,Tea,Spicy Eye Opener Chai Rg
-40,Barista Espresso,Coffee,Cappuccino
-38,Barista Espresso,Coffee,Latte
-54,Brewed Chai tea,Tea,Morning Sunrise Chai Rg
-45,Brewed herbal tea,Tea,Peppermint Lg
-24,Drip coffee,Coffee,Our Old Time Diner Blend Lg
-23,Drip coffee,Coffee,Our Old Time Diner Blend Rg
-46,Brewed Green tea,Tea,Serenity Green Tea Rg
-32,Gourmet brewed coffee,Coffee,Ethiopia Rg
-36,Premium brewed coffee,Coffee,Jamaican Coffee River Lg
-74,Biscotti,Bakery,Ginger Biscotti
-53,Brewed Chai tea,Tea,Traditional Blend Chai Lg
-41,Barista Espresso,Coffee,Cappuccino Lg
-47,Brewed Green tea,Tea,Serenity Green Tea Lg
-72,Scone,Bakery,Ginger Scone
-35,Premium brewed coffee,Coffee,Jamaican Coffee River Rg
-22,Drip coffee,Coffee,Our Old Time Diner Blend Sm
-60,Hot chocolate,Drinking Chocolate,Sustainably Grown Organic Rg
-51,Brewed Black tea,Tea,Earl Grey Lg
-73,Pastry,Bakery,Almond Croissant
-39,Barista Espresso,Coffee,Latte Rg
-31,Gourmet brewed coffee,Coffee,Ethiopia Sm
-44,Brewed herbal tea,Tea,Peppermint Rg
-78,Scone,Bakery,Scottish Cream Scone 
-50,Brewed Black tea,Tea,Earl Grey Rg
-27,Organic brewed coffee,Coffee,Brazilian Lg
-49,Brewed Black tea,Tea,English Breakfast Lg
-30,Gourmet brewed coffee,Coffee,Columbian Medium Roast Lg
-29,Gourmet brewed coffee,Coffee,Columbian Medium Roast Rg
-37,Barista Espresso,Coffee,Espresso shot
-26,Organic brewed coffee,Coffee,Brazilian Rg
-25,Organic brewed coffee,Coffee,Brazilian Sm
-55,Brewed Chai tea,Tea,Morning Sunrise Chai Lg
-75,Pastry,Bakery,Croissant
-48,Brewed Black tea,Tea,English Breakfast Rg
-71,Pastry,Bakery,Chocolate Croissant
-34,Premium brewed coffee,Coffee,Jamaican Coffee River Sm
-87,Barista Espresso,Coffee,Ouro Brasileiro shot
-58,Hot chocolate,Drinking Chocolate,Dark chocolate Rg
-28,Gourmet brewed coffee,Coffee,Columbian Medium Roast Sm
-77,Scone,Bakery,Oatmeal Scone
-76,Biscotti,Bakery,Chocolate Chip Biscotti
-52,Brewed Chai tea,Tea,Traditional Blend Chai Rg
-57,Brewed Chai tea,Tea,Spicy Eye Opener Chai Lg
-43,Brewed herbal tea,Tea,Lemon Grass Lg
-79,Scone,Bakery,Jumbo Savory Scone
-70,Scone,Bakery,Cranberry Scone
-69,Biscotti,Bakery,Hazelnut Biscotti
-65,Sugar free syrup,Flavours,Sugar Free Vanilla syrup
-64,Regular syrup,Flavours,Hazelnut syrup
-84,Regular syrup,Flavours,Chocolate syrup
-63,Regular syrup,Flavours,Carmel syrup
-1,Organic Beans,Coffee beans,Brazilian - Organic
-17,Chai tea,Loose Tea,Morning Sunrise Chai
-4,Espresso Beans,Coffee beans,Primo Espresso Roast
-19,Drinking Chocolate,Packaged Chocolate,Dark chocolate
-16,Chai tea,Loose Tea,Traditional Blend Chai
-20,Organic Chocolate,Packaged Chocolate,Sustainably Grown Organic
-21,Drinking Chocolate,Packaged Chocolate,Chili Mayan
-13,Black tea,Loose Tea,English Breakfast
-5,Gourmet Beans,Coffee beans,Columbian Medium Roast
-2,House blend Beans,Coffee beans,Our Old Time Diner Blend
-9,Organic Beans,Coffee beans,Organic Decaf Blend
-12,Herbal tea,Loose Tea,Peppermint
-3,Espresso Beans,Coffee beans,Espresso Roast
-82,Housewares,Branded,I Need My Bean! Diner mug
-14,Black tea,Loose Tea,Earl Grey
-81,Clothing,Branded,I Need My Bean! T-shirt
-8,Premium Beans,Coffee beans,Civet Cat
-18,Chai tea,Loose Tea,Spicy Eye Opener Chai
-11,Herbal tea,Loose Tea,Lemon Grass
-6,Gourmet Beans,Coffee beans,Ethiopia
-7,Premium Beans,Coffee beans,Jamacian Coffee River
-10,Green beans,Coffee beans,Guatemalan Sustainably Grown
-83,Housewares,Branded,I Need My Bean! Latte cup
-15,Green tea,Loose Tea,Serenity Green Tea
+product_id,product_category,product_type,product_detail,unit_price,fulfilment_type
+1,Coffee beans,Organic Beans,Brazilian - Organic,18.0,finished_good
+2,Coffee beans,House blend Beans,Our Old Time Diner Blend,18.0,finished_good
+3,Coffee beans,Espresso Beans,Espresso Roast,14.75,finished_good
+4,Coffee beans,Espresso Beans,Primo Espresso Roast,20.45,finished_good
+5,Coffee beans,Gourmet Beans,Columbian Medium Roast,15.0,finished_good
+6,Coffee beans,Gourmet Beans,Ethiopia,21.0,finished_good
+7,Coffee beans,Premium Beans,Jamacian Coffee River,19.75,finished_good
+8,Coffee beans,Premium Beans,Civet Cat,45.0,finished_good
+9,Coffee beans,Organic Beans,Organic Decaf Blend,22.5,finished_good
+10,Coffee beans,Green beans,Guatemalan Sustainably Grown,10.0,finished_good
+11,Loose Tea,Herbal tea,Lemon Grass,8.95,finished_good
+12,Loose Tea,Herbal tea,Peppermint,8.95,finished_good
+13,Loose Tea,Black tea,English Breakfast,8.95,finished_good
+14,Loose Tea,Black tea,Earl Grey,8.95,finished_good
+15,Loose Tea,Green tea,Serenity Green Tea,9.25,finished_good
+16,Loose Tea,Chai tea,Traditional Blend Chai,8.95,finished_good
+17,Loose Tea,Chai tea,Morning Sunrise Chai,9.5,finished_good
+18,Loose Tea,Chai tea,Spicy Eye Opener Chai,10.95,finished_good
+19,Packaged Chocolate,Drinking Chocolate,Dark chocolate,6.4,finished_good
+20,Packaged Chocolate,Organic Chocolate,Sustainably Grown Organic,7.6,finished_good
+21,Packaged Chocolate,Drinking Chocolate,Chili Mayan,13.33,finished_good
+22,Coffee,Drip coffee,Our Old Time Diner Blend Sm,2.0,prepared
+23,Coffee,Drip coffee,Our Old Time Diner Blend Rg,2.5,prepared
+24,Coffee,Drip coffee,Our Old Time Diner Blend Lg,3.0,prepared
+25,Coffee,Organic brewed coffee,Brazilian Sm,2.2,prepared
+26,Coffee,Organic brewed coffee,Brazilian Rg,3.0,prepared
+27,Coffee,Organic brewed coffee,Brazilian Lg,3.5,prepared
+28,Coffee,Gourmet brewed coffee,Columbian Medium Roast Sm,2.0,prepared
+29,Coffee,Gourmet brewed coffee,Columbian Medium Roast Rg,2.5,prepared
+30,Coffee,Gourmet brewed coffee,Columbian Medium Roast Lg,3.0,prepared
+31,Coffee,Gourmet brewed coffee,Ethiopia Sm,2.2,prepared
+32,Coffee,Gourmet brewed coffee,Ethiopia Rg,3.0,prepared
+33,Coffee,Gourmet brewed coffee,Ethiopia Lg,3.5,prepared
+34,Coffee,Premium brewed coffee,Jamaican Coffee River Sm,2.45,prepared
+35,Coffee,Premium brewed coffee,Jamaican Coffee River Rg,3.1,prepared
+36,Coffee,Premium brewed coffee,Jamaican Coffee River Lg,3.75,prepared
+37,Coffee,Barista Espresso,Espresso shot,3.0,prepared
+38,Coffee,Barista Espresso,Latte,3.75,prepared
+39,Coffee,Barista Espresso,Latte Rg,4.25,prepared
+40,Coffee,Barista Espresso,Cappuccino,3.75,prepared
+41,Coffee,Barista Espresso,Cappuccino Lg,4.25,prepared
+42,Tea,Brewed herbal tea,Lemon Grass Rg,2.5,prepared
+43,Tea,Brewed herbal tea,Lemon Grass Lg,3.0,prepared
+44,Tea,Brewed herbal tea,Peppermint Rg,2.5,prepared
+45,Tea,Brewed herbal tea,Peppermint Lg,3.0,prepared
+46,Tea,Brewed Green tea,Serenity Green Tea Rg,2.5,prepared
+47,Tea,Brewed Green tea,Serenity Green Tea Lg,3.0,prepared
+48,Tea,Brewed Black tea,English Breakfast Rg,2.5,prepared
+49,Tea,Brewed Black tea,English Breakfast Lg,3.0,prepared
+50,Tea,Brewed Black tea,Earl Grey Rg,2.5,prepared
+51,Tea,Brewed Black tea,Earl Grey Lg,3.0,prepared
+52,Tea,Brewed Chai tea,Traditional Blend Chai Rg,2.5,prepared
+53,Tea,Brewed Chai tea,Traditional Blend Chai Lg,3.0,prepared
+54,Tea,Brewed Chai tea,Morning Sunrise Chai Rg,2.5,prepared
+55,Tea,Brewed Chai tea,Morning Sunrise Chai Lg,4.0,prepared
+56,Tea,Brewed Chai tea,Spicy Eye Opener Chai Rg,2.55,prepared
+57,Tea,Brewed Chai tea,Spicy Eye Opener Chai Lg,3.1,prepared
+58,Drinking Chocolate,Hot chocolate,Dark chocolate Rg,3.5,prepared
+59,Drinking Chocolate,Hot chocolate,Dark chocolate Lg,4.5,prepared
+60,Drinking Chocolate,Hot chocolate,Sustainably Grown Organic Rg,3.75,prepared
+61,Drinking Chocolate,Hot chocolate,Sustainably Grown Organic Lg,4.75,prepared
+63,Flavours,Regular syrup,Carmel syrup,0.8,prepared
+64,Flavours,Regular syrup,Hazelnut syrup,0.8,prepared
+65,Flavours,Sugar free syrup,Sugar Free Vanilla syrup,0.8,prepared
+69,Bakery,Biscotti,Hazelnut Biscotti,3.25,finished_good
+70,Bakery,Scone,Cranberry Scone,3.25,finished_good
+71,Bakery,Pastry,Chocolate Croissant,3.75,finished_good
+72,Bakery,Scone,Ginger Scone,3.25,finished_good
+73,Bakery,Pastry,Almond Croissant,3.75,finished_good
+74,Bakery,Biscotti,Ginger Biscotti,3.5,finished_good
+75,Bakery,Pastry,Croissant,3.5,finished_good
+76,Bakery,Biscotti,Chocolate Chip Biscotti,3.5,finished_good
+77,Bakery,Scone,Oatmeal Scone,3.0,finished_good
+78,Bakery,Scone,Scottish Cream Scone,4.5,finished_good
+79,Bakery,Scone,Jumbo Savory Scone,3.75,finished_good
+81,Branded,Clothing,I Need My Bean! T-shirt,28.0,finished_good
+82,Branded,Housewares,I Need My Bean! Diner mug,12.0,finished_good
+83,Branded,Housewares,I Need My Bean! Latte cup,14.0,finished_good
+84,Flavours,Regular syrup,Chocolate syrup,0.8,prepared
+87,Coffee,Barista Espresso,Ouro Brasileiro shot,3.0,prepared
