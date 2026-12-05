@@ -1,11 +1,21 @@
-class Recipe:      #DataManager se ek product ki recipe lo, uski copy banao, ingredient quantities ko order quantity se multiply karo aur calculated DataFrame return kar do.
+class Recipe:
+    """Managing product recipes and check ingredient availability."""
+
     def __init__(self, data, inventory):
+        """Connecting the Recipe class to DataManager and Inventory."""
         self.data = data
         self.inventory = inventory
 
     def calculate_requirements(self, product_id, quantity):
-        recipe = self.data.get_recipe(product_id).copy()   #DataManager bhai, mujhe product 40 ki recipe nikaal ke de. Aur uski ek separate copy bana de,
-                                                           #kyunki main uspar calculations karne wala hoon aur original recipe ko disturb nahi karna chahta.
+        """Calculate the ingredient quantities required for an order."""
+
+        # Gets a product's recipe from DataManager, makes a copy,
+        # multiply ingredient quantities by the order quantity
+        # and return the calculated DataFrame.
+
+        # Making a separate copy because calculations will be
+        # performed on it without disturbing the original recipe.
+        recipe = self.data.get_recipe(product_id).copy()
 
         if recipe.empty or quantity <= 0:
             return None
@@ -13,8 +23,9 @@ class Recipe:      #DataManager se ek product ki recipe lo, uski copy banao, ing
         recipe["quantity_required"] *= quantity
 
         return recipe
-    
+
     def get_recipe_details(self, product_id):
+        """This method returns recipe details with ingredient names and units."""
         recipe = self.data.get_recipe(product_id)
         ingredients = self.data.get_inventory()
 
@@ -23,8 +34,9 @@ class Recipe:      #DataManager se ek product ki recipe lo, uski copy banao, ing
             on="ingredient_id",
             how="left"
         )
-    
+
     def get_missing_ingredients(self, product_id, quantity):
+        """This method returns ingredient IDs with insufficient available stock."""
         requirements = self.calculate_requirements(
             product_id, quantity
         )
@@ -44,8 +56,9 @@ class Recipe:      #DataManager se ek product ki recipe lo, uski copy banao, ing
                 missing.append(ingredient_id)
 
         return missing
-    
+
     def check_recipe_availability(self, product_id, quantity):
+        """This method will check whether all required ingredients are available."""
         missing = self.get_missing_ingredients(
             product_id, quantity
         )

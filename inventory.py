@@ -1,12 +1,20 @@
 class Inventory:
+    """This class manages ingredient stock levels and inventory operations."""
+
     def __init__(self, data):
+        """Connecting the inventory class to the DataManager object."""
         self.data = data
+
     def get_low_stock(self):
+        """This method will return ingredients at or below their minimum stock levels."""
         ingredients = self.data.get_inventory()
+
         return ingredients[
             ingredients["current_stock"] <= ingredients["minimum_stock"]
         ]
+
     def check_stock(self, ingredient_id, quantity):
+        """This method will check if the required ingredient quantity is available."""
         ingredients = self.data.get_inventory()
 
         item = ingredients[
@@ -18,13 +26,14 @@ class Inventory:
 
         return item["current_stock"].iloc[0] >= quantity
 
-
     def deduct_stock(self, ingredient_id, quantity):
-        # Checking  if sufficient stock is available
+        """This method will deduct the required quantity from the current stock."""
+
+        # Checking if sufficient stock is available
         if not self.check_stock(ingredient_id, quantity):
             return False
 
-        # Retrieving the ingredients dataframe
+        # Retrieving the ingredients DataFrame
         ingredients = self.data.get_inventory()
 
         # Reducing the stock of the selected ingredient
@@ -34,14 +43,17 @@ class Inventory:
         ] -= quantity
 
         return True
+
     def replenish_stock(self, ingredient_id, quantity):
-        # retrieving the ingredients dataframe
+        """Increase the current stock and save the updated inventory."""
+
+        # Retrieving the ingredients DataFrame
         ingredients = self.data.get_inventory()
 
-        # findingthe ingredient using its ID
+        # Finding the ingredient using its ID
         item = ingredients["ingredient_id"] == ingredient_id
 
-        # rejecting invalid ingredient IDs or quantities
+        # Rejecting invalid ingredient IDs or quantities
         if not item.any() or quantity <= 0:
             return False
 

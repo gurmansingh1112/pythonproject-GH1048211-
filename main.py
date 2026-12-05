@@ -1,24 +1,40 @@
+"""Interactive menu for the cafe inventory management system."""
+
 from data_manager import DataManager
 from inventory import Inventory
-
 from recipe import Recipe
 from transaction import Transaction
 
-data = DataManager()                    #Jab data = DataManager() execute hota hai, constructor automatically execute hota hai aur chaaron CSV files DataFrames ke form mein memory mein load ho jaati hain 
-                                        #jo ki isne data_manager wali file ke dataManager class se uthai h 
-inventory = Inventory(data)             #Yaani Inventory ko humne chaaron tables individually nahi di. Humne usko woh poora object("data") de diya jiske andar chaaron tables already available hain.
 
+# When data = DataManager() is executed, the constructor
+# automatically runs and loads all four CSV files into memory
+# as DataFrames through the DataManager class in data_manager.py.
+data = DataManager()
+
+# I have not passed the four tables individually to Inventory.
+# Instead, I have passed the entire object (data), which
+# already contains all four tables.
+inventory = Inventory(data)
 
 recipe = Recipe(data, inventory)
 transaction = Transaction(data, inventory, recipe)
 
-'''1. Python Inventory class ke get_low_stock() method mein jaata hai.
-2. Inventory class self.data.get_inventory() ke through DataManager se ingredients ki poori table maangti hai.
-3. DataManager ingredients ka DataFrame return karta hai.
-4. Inventory class us DataFrame mein current stock aur minimum stock compare karti hai.
-5. Jin ingredients ka current stock minimum stock se kam ya barabar hai, unki rows return karti hai.
-6. main.py returned result ko print karta hai.'''
-### DataManager ka kaam data dena hai, Inventory ka kaam us data par stock-related operations perform karna hai, aur main.py ka kaam un operations ko call karna aur result dikhana hai.###
+
+# Understanding the execution flow of get_low_stock():
+#
+# 1. Python enters the get_low_stock() method of the Inventory class.
+# 2. Inventory requests the complete ingredients table from
+#    DataManager through self.data.get_inventory().
+# 3. DataManager returns the ingredients DataFrame.
+# 4. Inventory compares the current stock and minimum stock
+#    in that DataFrame.
+# 5. It returns the rows of ingredients whose current stock
+#    is less than or equal to their minimum stock.
+# 6. main.py prints the returned result.
+
+# DataManager provides the data, Inventory performs stock-related
+# operations on that data, and main.py calls those operations
+# and displays their results.
 
 
 while True:
@@ -45,11 +61,12 @@ while True:
 
     elif choice == "3":
         print(inventory.get_low_stock().to_string(index=False))
-    
+
     elif choice == "4":
         try:
             product_id = int(input("Enter product ID: "))
-            print(data.get_recipe(product_id).to_string(index=False))
+            print(recipe.get_recipe_details(product_id).to_string(index=False))
+
         except ValueError:
             print("Please enter a valid product ID.")
 
@@ -65,7 +82,7 @@ while True:
 
         except ValueError:
             print("Please enter valid numbers.")
-    
+
     elif choice == "6":
         try:
             ingredient_id = int(input("Enter ingredient ID: "))
@@ -82,7 +99,7 @@ while True:
         except OSError:
             print("Unable to save inventory. Restart the application.")
             break
-    
+
     elif choice == "7":
         try:
             product_id = int(input("Enter product ID: "))
@@ -102,7 +119,7 @@ while True:
         except OSError:
             print("File saving failed. Check sales and inventory records.")
             break
-        
+
     elif choice == "8":
         try:
             sales = transaction.get_sales_history()
@@ -114,8 +131,7 @@ while True:
 
         except OSError:
             print("Unable to read sales history.")
-    
-    
+
     elif choice == "9":
         print("Thank you. Goodbye!")
         break
