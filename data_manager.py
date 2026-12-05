@@ -25,4 +25,7 @@ class DataManager:
         return self.recipes[
             self.recipes["product_id"] == product_id
         ]
-print(DataManager().get_inventory().head())
+    def save_inventory(self):
+        self.ingredients.to_csv(
+            "ingredients.csv", index=False
+        )

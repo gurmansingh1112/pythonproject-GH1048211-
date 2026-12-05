@@ -1,14 +1,14 @@
 ingredient_id,ingredient_name,unit,stock_type,current_stock,minimum_stock
-1,Espresso Beans,g,ingredient,10000,2400
+1,Espresso Beans,g,ingredient,9856,2400
 2,Brewed Coffee Beans,g,ingredient,23600,7000
 3,Loose Tea Leaves,g,ingredient,5800,1300
 4,Hot Chocolate Powder,g,ingredient,13100,3300
-5,Milk,ml,ingredient,132600,51900
-6,Caramel Syrup,ml,ingredient,120,200
+5,Milk,ml,ingredient,131640,51900
+6,Caramel Syrup,ml,ingredient,620,200
 7,Hazelnut Syrup,ml,ingredient,600,100
 8,Chocolate Syrup,ml,ingredient,600,100
 9,Sugar Free Vanilla Syrup,ml,ingredient,400,100
-10,Paper Cup - Small (12 oz),piece,ingredient,550,150
+10,Paper Cup - Small (12 oz),piece,ingredient,542,150
 11,Paper Cup - Regular (16 oz),piece,ingredient,1200,400
 12,Paper Cup - Large (20 oz),piece,ingredient,1700,400
 101,Brazilian - Organic (Coffee beans),piece,retail_item,14,3

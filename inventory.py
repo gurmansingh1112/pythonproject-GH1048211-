@@ -4,7 +4,7 @@ class Inventory:
     def get_low_stock(self):
         ingredients = self.data.get_inventory()
         return ingredients[
-            ingredients["current_stock"] < ingredients["minimum_stock"]
+            ingredients["current_stock"] <= ingredients["minimum_stock"]
         ]
     def check_stock(self, ingredient_id, quantity):
         ingredients = self.data.get_inventory()
@@ -47,5 +47,7 @@ class Inventory:
 
         # Adding received quantity to existing stock
         ingredients.loc[item, "current_stock"] += quantity
+
+        self.data.save_inventory()
 
         return True
